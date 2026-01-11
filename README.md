@@ -105,13 +105,9 @@ uv add numpy pandas fastapi
 
 ## 5. Install Dependencies from requirements.txt
 
-### Incorrect Command
 
-```
-uv add -r requirement.txt
-```
 
-### Correct Command
+###  Command
 
 ```
 uv add -r requirements.txt
@@ -129,12 +125,6 @@ uv add -r requirements.txt
 ---
 
 ## 6. Run Python Application
-
-### Incorrect Command
-
-```
-uv run pyton main.pu
-```
 
 ### Correct Command
 
