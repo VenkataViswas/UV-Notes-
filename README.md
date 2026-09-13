@@ -165,14 +165,10 @@ uv run python main.py
 
 ---
 
-## Invalid Commands Summary
-
-| Command              | Issue                      |
-| -------------------- | -------------------------- |
-| uv start venv        | Invalid command            |
-| uv run pyton main.pu | Typo error                 |
-| requirement.txt      | Should be requirements.txt |
-
+## run flask app 
+```
+uv run flask --app tier_2_project.app run --debug
+```
 ---
 
 ## Key Takeaways
